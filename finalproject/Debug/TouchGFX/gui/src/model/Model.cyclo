@@ -1,0 +1,53 @@
+../TouchGFX/gui/src/model/Model.cpp:4:1:Model::Model()	1
+../TouchGFX/gui/src/model/Model.cpp:9:6:void Model::tick()	2
+../TouchGFX/gui/src/model/Model.cpp:21:6:void Model::setVehicleSpeed(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:28:9:uint8_t Model::getVehicleSpeed() const	1
+../TouchGFX/gui/src/model/Model.cpp:32:17:void Model_setVehicleSpeed(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:42:6:void Model::setVehicleFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:49:9:uint8_t Model::getVehicleFuel() const	1
+../TouchGFX/gui/src/model/Model.cpp:53:17:void Model_setVehicleFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:63:6:void Model::setVehicleTotalFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:70:9:uint8_t Model::getVehicleTotalFuel() const	1
+../TouchGFX/gui/src/model/Model.cpp:74:17:void Model_setVehicleTotalFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:84:6:void Model::setVehicleRpm(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:91:10:uint16_t Model::getVehicleRpm() const	1
+../TouchGFX/gui/src/model/Model.cpp:95:17:void Model_setVehicleRpm(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:105:6:void Model::setVehicleTop(uint32_t)	2
+../TouchGFX/gui/src/model/Model.cpp:112:10:uint32_t Model::getVehicleTop() const	1
+../TouchGFX/gui/src/model/Model.cpp:116:17:void Model_setVehicleTop(uint32_t)	2
+../TouchGFX/gui/src/model/Model.cpp:126:6:void Model::setVehicleDop(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:133:9:uint8_t Model::getVehicleDop() const	1
+../TouchGFX/gui/src/model/Model.cpp:137:17:void Model_setVehicleDop(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:147:6:void Model::setVehicleFdop(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:154:9:uint8_t Model::getVehicleFdop() const	1
+../TouchGFX/gui/src/model/Model.cpp:158:17:void Model_setVehicleFdop(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:168:6:void Model::setVehicleAvgFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:175:9:uint8_t Model::getVehicleAvgFuel() const	1
+../TouchGFX/gui/src/model/Model.cpp:179:17:void Model_setVehicleAvgFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:189:6:void Model::setVehicleFavgFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:196:9:uint8_t Model::getVehicleFavgFuel() const	1
+../TouchGFX/gui/src/model/Model.cpp:200:17:void Model_setVehicleFavgFuel(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:210:6:void Model::setVehicleDriveMode(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:217:9:uint8_t Model::getVehicleDriveMode() const	1
+../TouchGFX/gui/src/model/Model.cpp:221:17:void Model_setVehicleDriveMode(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:231:6:void Model::setVehiclePoDist(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:238:10:uint16_t Model::getVehiclePoDist() const	1
+../TouchGFX/gui/src/model/Model.cpp:242:17:void Model_setVehiclePoDist(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:252:6:void Model::setVehiclePoTime(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:259:9:uint8_t Model::getVehiclePoTime() const	1
+../TouchGFX/gui/src/model/Model.cpp:263:17:void Model_setVehiclePoTime(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:273:6:void Model::setVehiclePoint(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:280:10:uint16_t Model::getVehiclePoint() const	1
+../TouchGFX/gui/src/model/Model.cpp:284:17:void Model_setVehiclePoint(uint16_t)	2
+../TouchGFX/gui/src/model/Model.cpp:294:6:void Model::setVehicleRealPoint(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:301:9:uint8_t Model::getVehicleRealPoint() const	1
+../TouchGFX/gui/src/model/Model.cpp:305:17:void Model_setVehicleRealPoint(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:315:6:void Model::setVehicleOpHour(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:322:9:uint8_t Model::getVehicleOpHour() const	1
+../TouchGFX/gui/src/model/Model.cpp:326:17:void Model_setVehicleOpHour(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:336:6:void Model::setVehicleOpMinute(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:343:9:uint8_t Model::getVehicleOpMinute() const	1
+../TouchGFX/gui/src/model/Model.cpp:347:17:void Model_setVehicleOpMinute(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:357:6:void Model::setVehicleOpSecond(uint8_t)	2
+../TouchGFX/gui/src/model/Model.cpp:364:9:uint8_t Model::getVehicleOpSecond() const	1
+../TouchGFX/gui/src/model/Model.cpp:368:17:void Model_setVehicleOpSecond(uint8_t)	2

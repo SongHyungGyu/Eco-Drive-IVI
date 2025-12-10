@@ -1,0 +1,6 @@
+../Core/Src/screen_sync.c:35:6:screen1_ready_flag_set	1
+../Core/Src/screen_sync.c:39:6:screen1_ready_flag_clear	1
+../Core/Src/screen_sync.c:43:6:screen2_ready_flag_set	1
+../Core/Src/screen_sync.c:47:6:screen2_ready_flag_clear	1
+../Core/Src/screen_sync.c:51:6:screen3_ready_flag_set	1
+../Core/Src/screen_sync.c:55:6:screen3_ready_flag_clear	1

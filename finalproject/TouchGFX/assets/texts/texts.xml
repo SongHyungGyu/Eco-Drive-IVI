@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.25.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_NRMZ" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Distance</Translation>
+      </Text>
+      <Text Id="__SingleUse_WQAB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt; km</Translation>
+      </Text>
+      <Text Id="__SingleUse_HBZZ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MES7" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Avg fuel</Translation>
+      </Text>
+      <Text Id="__SingleUse_HBBE" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;.</Translation>
+      </Text>
+      <Text Id="__SingleUse_TSYZ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">: &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_BMZB" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WSYT" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt; :</Translation>
+      </Text>
+      <Text Id="__SingleUse_9P46" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Point&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_1QOI" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">over fuel&#10;&lt;value&gt; cc</Translation>
+      </Text>
+      <Text Id="__SingleUse_D568" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_TSNO" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Time&#10;&lt;value&gt; s</Translation>
+      </Text>
+      <Text Id="__SingleUse_83VQ" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Distance&#10;&lt;value&gt; m</Translation>
+      </Text>
+      <Text Id="__SingleUse_3WMZ" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;.</Translation>
+      </Text>
+      <Text Id="__SingleUse_0DL3" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_TAI0" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">RPM&#10;&lt;value&gt; rpm</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZOYX" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Speed&#10;&lt;value&gt; km/h</Translation>
+      </Text>
+      <Text Id="__SingleUse_C9BY" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Fuel&#10;&lt;value&gt; L</Translation>
+      </Text>
+      <Text Id="__SingleUse_OGRT" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_RV1X" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Back</Translation>
+      </Text>
+      <Text Id="__SingleUse_O7IP" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Fuel</Translation>
+      </Text>
+      <Text Id="__SingleUse_3E35" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="speed" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Speed&#10;&lt;value&gt; km/h</Translation>
+      </Text>
+      <Text Id="__SingleUse_9TDS" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Back</Translation>
+      </Text>
+      <Text Id="__SingleUse_R01H" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Speed</Translation>
+      </Text>
+      <Text Id="__SingleUse_0R7B" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Back</Translation>
+      </Text>
+      <Text Id="__SingleUse_GN98" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Start</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WidgetWildcardCharacters="-., 0123456789" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>
